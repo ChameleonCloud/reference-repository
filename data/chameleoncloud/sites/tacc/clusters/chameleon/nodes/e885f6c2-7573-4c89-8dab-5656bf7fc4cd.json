@@ -49,7 +49,7 @@
   },
   "storage_devices": [
     {
-      "device": "sdj",
+      "device": "sdk",
       "humanized_size": "2000 GB",
       "interface": "SAS",
       "media_type": "Rotational",
@@ -61,7 +61,7 @@
       "wwn": "0x5000c50088dc6a97"
     },
     {
-      "device": "sdh",
+      "device": "sdi",
       "humanized_size": "2000 GB",
       "interface": "SAS",
       "media_type": "Rotational",
@@ -73,7 +73,7 @@
       "wwn": "0x5000c50088ddb713"
     },
     {
-      "device": "sdo",
+      "device": "sdp",
       "humanized_size": "2000 GB",
       "interface": "SAS",
       "media_type": "Rotational",
@@ -85,7 +85,7 @@
       "wwn": "0x5000c50088ddb97f"
     },
     {
-      "device": "sdq",
+      "device": "sdn",
       "humanized_size": "2000 GB",
       "interface": "SAS",
       "media_type": "Rotational",
@@ -97,7 +97,7 @@
       "wwn": "0x5000c50088e97a4b"
     },
     {
-      "device": "sdi",
+      "device": "sdh",
       "humanized_size": "2000 GB",
       "interface": "SAS",
       "media_type": "Rotational",
@@ -109,7 +109,7 @@
       "wwn": "0x5000c50088e9a12b"
     },
     {
-      "device": "sdp",
+      "device": "sdm",
       "humanized_size": "2000 GB",
       "interface": "SAS",
       "media_type": "Rotational",
@@ -121,7 +121,7 @@
       "wwn": "0x5000c50088e9ef33"
     },
     {
-      "device": "sdb",
+      "device": "sdc",
       "humanized_size": "2000 GB",
       "interface": "SAS",
       "media_type": "Rotational",
@@ -133,7 +133,7 @@
       "wwn": "0x5000c50088e9f857"
     },
     {
-      "device": "sdf",
+      "device": "sdg",
       "humanized_size": "2000 GB",
       "interface": "SAS",
       "media_type": "Rotational",
@@ -145,7 +145,7 @@
       "wwn": "0x5000c50088ea4e63"
     },
     {
-      "device": "sda",
+      "device": "sdb",
       "humanized_size": "2000 GB",
       "interface": "SAS",
       "media_type": "Rotational",
@@ -169,7 +169,7 @@
       "wwn": "0x5000c50088eac4b7"
     },
     {
-      "device": "sde",
+      "device": "sdf",
       "humanized_size": "2000 GB",
       "interface": "SAS",
       "media_type": "Rotational",
@@ -181,7 +181,7 @@
       "wwn": "0x5000c50088ebc377"
     },
     {
-      "device": "sdd",
+      "device": "sde",
       "humanized_size": "2000 GB",
       "interface": "SAS",
       "media_type": "Rotational",
@@ -193,7 +193,7 @@
       "wwn": "0x5000c50088ebdee7"
     },
     {
-      "device": "sdm",
+      "device": "sdo",
       "humanized_size": "2000 GB",
       "interface": "SAS",
       "media_type": "Rotational",
@@ -205,7 +205,7 @@
       "wwn": "0x5000c50088ebe20f"
     },
     {
-      "device": "sdc",
+      "device": "sdd",
       "humanized_size": "2000 GB",
       "interface": "SAS",
       "media_type": "Rotational",
@@ -217,7 +217,7 @@
       "wwn": "0x5000c50088ebf803"
     },
     {
-      "device": "sdk",
+      "device": "sdj",
       "humanized_size": "2000 GB",
       "interface": "SAS",
       "media_type": "Rotational",
@@ -229,7 +229,7 @@
       "wwn": "0x5000c50088ec2317"
     },
     {
-      "device": "sdn",
+      "device": "sdq",
       "humanized_size": "2000 GB",
       "interface": "SAS",
       "media_type": "Rotational",
@@ -241,7 +241,7 @@
       "wwn": "0x5000c50088ee7c93"
     },
     {
-      "device": "sdg",
+      "device": "sda",
       "humanized_size": "400 GB",
       "interface": "SATA",
       "media_type": "SSD",

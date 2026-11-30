@@ -5,9 +5,9 @@
     "smt_size": 160
   },
   "bios": {
-    "release_date": "2022-09-14",
+    "release_date": "2026-08-04",
     "vendor": "Dell",
-    "version": "1.8.2"
+    "version": "1.22.1"
   },
   "boot_mode": "uefi",
   "chassis": {

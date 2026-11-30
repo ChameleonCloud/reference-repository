@@ -16,7 +16,10 @@
     "serial": "CY4FGT3"
   },
   "gpu": {
-    "gpu": false
+    "gpu": true,
+    "gpu_count": 1,
+    "gpu_model": "GA100 [A100 PCIe 40GB]",
+    "gpu_vendor": "NVIDIA"
   },
   "infiniband": false,
   "lease_mode": "baremetal",

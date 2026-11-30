@@ -21,7 +21,7 @@
     "gpu_model": "Arcturus GL-XL [Instinct MI100]",
     "gpu_vendor": "AMD"
   },
-  "infiniband": false,
+  "infiniband": true,
   "lease_mode": "baremetal",
   "main_memory": {
     "humanized_ram_size": "256 GiB",
@@ -31,6 +31,15 @@
     "wattmeter": false
   },
   "network_adapters": [
+    {
+      "device": "ibp161s0",
+      "driver": "mlx5_core[ib_ipoib]",
+      "enabled": true,
+      "interface": "InfiniBand",
+      "mac": "1c:34:da:03:00:6e:8f:42",
+      "model": "MT28908 Family [ConnectX-6]",
+      "vendor": "Mellanox"
+    },
     {
       "device": "ens3f0",
       "driver": "qede",

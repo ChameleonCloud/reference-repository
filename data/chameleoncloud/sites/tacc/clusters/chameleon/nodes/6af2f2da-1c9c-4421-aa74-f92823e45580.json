@@ -58,7 +58,7 @@
   },
   "storage_devices": [
     {
-      "device": "sdj",
+      "device": "sdl",
       "humanized_size": "2000 GB",
       "interface": "SAS",
       "media_type": "Rotational",
@@ -70,7 +70,7 @@
       "wwn": "0x5000c50088dc6b63"
     },
     {
-      "device": "sdm",
+      "device": "sdp",
       "humanized_size": "2000 GB",
       "interface": "SAS",
       "media_type": "Rotational",
@@ -94,7 +94,7 @@
       "wwn": "0x5000c50088dcbb6f"
     },
     {
-      "device": "sdn",
+      "device": "sdm",
       "humanized_size": "2000 GB",
       "interface": "SAS",
       "media_type": "Rotational",
@@ -106,7 +106,7 @@
       "wwn": "0x5000c50088dcce73"
     },
     {
-      "device": "sdr",
+      "device": "sdq",
       "humanized_size": "2000 GB",
       "interface": "SAS",
       "media_type": "Rotational",
@@ -118,7 +118,7 @@
       "wwn": "0x5000c50088dce1eb"
     },
     {
-      "device": "sde",
+      "device": "sdf",
       "humanized_size": "2000 GB",
       "interface": "SAS",
       "media_type": "Rotational",
@@ -130,7 +130,7 @@
       "wwn": "0x5000c50088dd010f"
     },
     {
-      "device": "sdp",
+      "device": "sdr",
       "humanized_size": "2000 GB",
       "interface": "SAS",
       "media_type": "Rotational",
@@ -166,7 +166,7 @@
       "wwn": "0x5000c50088dd92cb"
     },
     {
-      "device": "sdf",
+      "device": "sde",
       "humanized_size": "2000 GB",
       "interface": "SAS",
       "media_type": "Rotational",
@@ -190,7 +190,7 @@
       "wwn": "0x5000c50088e9d753"
     },
     {
-      "device": "sdk",
+      "device": "sdj",
       "humanized_size": "2000 GB",
       "interface": "SAS",
       "media_type": "Rotational",
@@ -214,7 +214,7 @@
       "wwn": "0x5000c50088ebe4cf"
     },
     {
-      "device": "sdq",
+      "device": "sdn",
       "humanized_size": "2000 GB",
       "interface": "SAS",
       "media_type": "Rotational",
@@ -238,7 +238,7 @@
       "wwn": "0x5000c50088ebed8f"
     },
     {
-      "device": "sdl",
+      "device": "sdk",
       "humanized_size": "2000 GB",
       "interface": "SAS",
       "media_type": "Rotational",
