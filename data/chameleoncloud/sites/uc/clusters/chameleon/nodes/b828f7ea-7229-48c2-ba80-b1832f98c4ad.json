@@ -21,8 +21,8 @@
   "infiniband": false,
   "lease_mode": "baremetal",
   "main_memory": {
-    "humanized_ram_size": "3840 GiB",
-    "ram_size": 4123168604160
+    "humanized_ram_size": "3712 GiB",
+    "ram_size": 3985729650688
   },
   "monitoring": {
     "wattmeter": false
@@ -67,7 +67,7 @@
   },
   "storage_devices": [
     {
-      "device": "sda",
+      "device": "sdc",
       "humanized_size": "480 GB",
       "interface": "SATA",
       "media_type": "SSD",
@@ -90,7 +90,7 @@
       "wwn": "0x58ce38ee21498f29"
     },
     {
-      "device": "sdc",
+      "device": "sda",
       "humanized_size": "960 GB",
       "interface": "SAS",
       "media_type": "SSD",
