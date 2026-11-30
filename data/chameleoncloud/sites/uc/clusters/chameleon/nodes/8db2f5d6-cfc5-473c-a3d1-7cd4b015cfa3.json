@@ -22,7 +22,7 @@
     "gpu_model": "GA100 [A100 PCIe 80GB]",
     "gpu_vendor": "NVIDIA"
   },
-  "infiniband": false,
+  "infiniband": true,
   "lease_mode": "baremetal",
   "main_memory": {
     "humanized_ram_size": "512 GiB",
@@ -51,6 +51,15 @@
       "model": "Ethernet Controller E810-C for SFP",
       "rate": 25000000000,
       "vendor": "Intel"
+    },
+    {
+      "device": "ibp75s0",
+      "driver": "mlx5_core[ib_ipoib]",
+      "enabled": true,
+      "interface": "InfiniBand",
+      "mac": "e8:eb:d3:03:00:08:53:6e",
+      "model": "MT28908 Family [ConnectX-6]",
+      "vendor": "Mellanox"
     }
   ],
   "node_name": "21BG3Q3",
