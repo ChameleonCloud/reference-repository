@@ -19,6 +19,7 @@
     "gpu": false
   },
   "infiniband": false,
+  "lease_mode": "baremetal",
   "main_memory": {
     "humanized_ram_size": "512 GiB",
     "ram_size": 549755813888
@@ -78,7 +79,7 @@
       "interface": "SATA",
       "media_type": "SSD",
       "model": "SSDSCKKB480GZR",
-      "rev": "7CV1DL74",
+      "rev": "7CV1DL7C",
       "serial": "PHYK3110002Z480B",
       "size": 480000000000,
       "wwn": "0x55cd2e4156351134"
@@ -89,7 +90,7 @@
       "interface": "SATA",
       "media_type": "SSD",
       "model": "SSDSCKKB480GZR",
-      "rev": "7CV1DL74",
+      "rev": "7CV1DL7C",
       "serial": "PHYK3110003R480B",
       "size": 480000000000,
       "wwn": "0x55cd2e415635114e"

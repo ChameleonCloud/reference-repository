@@ -23,6 +23,7 @@
     "gpu_vendor": "NVIDIA"
   },
   "infiniband": false,
+  "lease_mode": "baremetal",
   "main_memory": {
     "humanized_ram_size": "512 GiB",
     "ram_size": 549755813888
