@@ -5,9 +5,9 @@
     "smt_size": 48
   },
   "bios": {
-    "release_date": "2021-10-06",
+    "release_date": "2025-11-07",
     "vendor": "Dell",
-    "version": "2.5.6"
+    "version": "2.22.0"
   },
   "boot_mode": "uefi",
   "chassis": {
@@ -81,7 +81,7 @@
       "interface": "PCIe",
       "media_type": "SSD",
       "model": "Dell Express Flash CD5 960G SFF",
-      "rev": "1.1.1",
+      "rev": "1.2.0",
       "serial": "90F0A07WTAFR",
       "size": 960000000000,
       "vendor": "Toshiba",

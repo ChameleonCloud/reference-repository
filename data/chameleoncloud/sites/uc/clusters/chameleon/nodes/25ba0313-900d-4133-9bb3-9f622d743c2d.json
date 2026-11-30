@@ -67,7 +67,7 @@
   },
   "storage_devices": [
     {
-      "device": "sdb",
+      "device": "sda",
       "humanized_size": "480 GB",
       "interface": "SATA",
       "media_type": "SSD",
@@ -78,7 +78,7 @@
       "wwn": "0x55cd2e4156333bce"
     },
     {
-      "device": "sda",
+      "device": "sdb",
       "humanized_size": "480 GB",
       "interface": "SATA",
       "media_type": "SSD",
