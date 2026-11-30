@@ -9,7 +9,7 @@
     "vendor": "Dell",
     "version": "2.3.10"
   },
-  "boot_mode": "bios",
+  "boot_mode": "uefi",
   "chassis": {
     "manufacturer": "Dell",
     "name": "PowerEdge R740",

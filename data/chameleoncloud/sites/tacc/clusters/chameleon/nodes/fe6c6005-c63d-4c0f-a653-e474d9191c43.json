@@ -66,7 +66,7 @@
   },
   "storage_devices": [
     {
-      "device": "sdc",
+      "device": "sdd",
       "humanized_size": "600 GB",
       "interface": "SAS",
       "media_type": "Rotational",
@@ -90,7 +90,7 @@
       "wwn": "0x5000c50095999673"
     },
     {
-      "device": "sdb",
+      "device": "sdg",
       "humanized_size": "600 GB",
       "interface": "SAS",
       "media_type": "Rotational",
@@ -102,7 +102,7 @@
       "wwn": "0x5000c500959a0b0b"
     },
     {
-      "device": "sdd",
+      "device": "sdf",
       "humanized_size": "600 GB",
       "interface": "SAS",
       "media_type": "Rotational",
@@ -114,7 +114,7 @@
       "wwn": "0x5000c500959a0cff"
     },
     {
-      "device": "sde",
+      "device": "sdh",
       "humanized_size": "1600 GB",
       "interface": "SAS",
       "media_type": "SSD",
@@ -125,7 +125,7 @@
       "wwn": "0x55cd2e404c2074db"
     },
     {
-      "device": "sdh",
+      "device": "sdc",
       "humanized_size": "1600 GB",
       "interface": "SAS",
       "media_type": "SSD",
@@ -136,7 +136,7 @@
       "wwn": "0x55cd2e404c20775b"
     },
     {
-      "device": "sdg",
+      "device": "sdb",
       "humanized_size": "1600 GB",
       "interface": "SAS",
       "media_type": "SSD",
@@ -147,7 +147,7 @@
       "wwn": "0x55cd2e404c2083ee"
     },
     {
-      "device": "sdf",
+      "device": "sde",
       "humanized_size": "1920 GB",
       "interface": "SAS",
       "media_type": "SSD",

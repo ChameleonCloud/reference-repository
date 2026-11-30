@@ -66,7 +66,7 @@
   },
   "storage_devices": [
     {
-      "device": "sda",
+      "device": "sdb",
       "humanized_size": "600 GB",
       "interface": "SAS",
       "media_type": "Rotational",
@@ -78,7 +78,7 @@
       "wwn": "0x5000c5009598a597"
     },
     {
-      "device": "sdb",
+      "device": "sda",
       "humanized_size": "600 GB",
       "interface": "SAS",
       "media_type": "Rotational",
@@ -90,7 +90,7 @@
       "wwn": "0x5000c5009598a7df"
     },
     {
-      "device": "sdc",
+      "device": "sdd",
       "humanized_size": "600 GB",
       "interface": "SAS",
       "media_type": "Rotational",
@@ -102,7 +102,7 @@
       "wwn": "0x5000c5009598aa0f"
     },
     {
-      "device": "sdd",
+      "device": "sdc",
       "humanized_size": "600 GB",
       "interface": "SAS",
       "media_type": "Rotational",

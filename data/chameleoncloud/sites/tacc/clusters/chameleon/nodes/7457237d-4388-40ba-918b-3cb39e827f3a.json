@@ -5,9 +5,9 @@
     "smt_size": 96
   },
   "bios": {
-    "release_date": "2025-03-26",
+    "release_date": "2026-04-01",
     "vendor": "Dell",
-    "version": "2.6.3"
+    "version": "2.10.1"
   },
   "boot_mode": "uefi",
   "chassis": {
@@ -17,7 +17,7 @@
   },
   "gpu": {
     "gpu": true,
-    "gpu_count": 4,
+    "gpu_count": 3,
     "gpu_model": "Ponte Vecchio XT (2 Tile) [Data Center GPU Max 1550]",
     "gpu_vendor": "Intel"
   },
