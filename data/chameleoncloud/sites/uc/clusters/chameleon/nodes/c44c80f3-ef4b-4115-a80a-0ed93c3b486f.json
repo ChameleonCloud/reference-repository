@@ -18,7 +18,8 @@
   "gpu": {
     "gpu": false
   },
-  "infiniband": false,
+  "infiniband": true,
+  "lease_mode": "baremetal",
   "main_memory": {
     "humanized_ram_size": "192 GiB",
     "ram_size": 206158430208
@@ -27,6 +28,15 @@
     "wattmeter": false
   },
   "network_adapters": [
+    {
+      "device": "ibp59s0",
+      "driver": "mlx5_core[ib_ipoib]",
+      "enabled": true,
+      "interface": "InfiniBand",
+      "mac": "1c:34:da:03:00:47:43:c0",
+      "model": "MT28908 Family [ConnectX-6]",
+      "vendor": "Mellanox"
+    },
     {
       "device": "eno1np0",
       "driver": "mlx5_core",
