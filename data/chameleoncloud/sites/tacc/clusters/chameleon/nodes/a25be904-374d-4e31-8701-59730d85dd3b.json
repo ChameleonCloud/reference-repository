@@ -82,7 +82,7 @@
       "wwn": "0x5000c50088db6a43"
     },
     {
-      "device": "sdp",
+      "device": "sdo",
       "humanized_size": "2000 GB",
       "interface": "SAS",
       "media_type": "Rotational",
@@ -94,7 +94,7 @@
       "wwn": "0x5000c50088dc6af3"
     },
     {
-      "device": "sdf",
+      "device": "sdg",
       "humanized_size": "2000 GB",
       "interface": "SAS",
       "media_type": "Rotational",
@@ -118,7 +118,7 @@
       "wwn": "0x5000c50088e97a87"
     },
     {
-      "device": "sdo",
+      "device": "sdp",
       "humanized_size": "2000 GB",
       "interface": "SAS",
       "media_type": "Rotational",
@@ -130,7 +130,7 @@
       "wwn": "0x5000c50088e9f7c3"
     },
     {
-      "device": "sdj",
+      "device": "sdm",
       "humanized_size": "2000 GB",
       "interface": "SAS",
       "media_type": "Rotational",
@@ -166,7 +166,7 @@
       "wwn": "0x5000c50088ea66c7"
     },
     {
-      "device": "sdl",
+      "device": "sdi",
       "humanized_size": "2000 GB",
       "interface": "SAS",
       "media_type": "Rotational",
@@ -190,7 +190,7 @@
       "wwn": "0x5000c50088eaa403"
     },
     {
-      "device": "sdi",
+      "device": "sdj",
       "humanized_size": "2000 GB",
       "interface": "SAS",
       "media_type": "Rotational",
@@ -202,7 +202,7 @@
       "wwn": "0x5000c50088eb858b"
     },
     {
-      "device": "sdg",
+      "device": "sdf",
       "humanized_size": "2000 GB",
       "interface": "SAS",
       "media_type": "Rotational",
@@ -226,7 +226,7 @@
       "wwn": "0x5000c50088ebc623"
     },
     {
-      "device": "sdm",
+      "device": "sdk",
       "humanized_size": "2000 GB",
       "interface": "SAS",
       "media_type": "Rotational",
@@ -238,7 +238,7 @@
       "wwn": "0x5000c50088ebf2d3"
     },
     {
-      "device": "sdk",
+      "device": "sdl",
       "humanized_size": "2000 GB",
       "interface": "SAS",
       "media_type": "Rotational",

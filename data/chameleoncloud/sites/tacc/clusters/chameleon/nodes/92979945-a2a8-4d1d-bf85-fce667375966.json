@@ -5,241 +5,260 @@
     "smt_size": 40
   },
   "bios": {
-    "release_date": "06/12/2018",
-    "vendor": "Dell Inc.",
-    "version": "2.8"
+    "release_date": "2018-05-23",
+    "vendor": "Dell",
+    "version": "2.8.0"
   },
+  "boot_mode": "uefi",
   "chassis": {
-    "manufacturer": "Dell Inc.",
-    "name": "PowerEdge FC430",
-    "serial": "9F8DF42"
+    "serial": ""
   },
   "gpu": {
     "gpu": false
   },
+  "infiniband": false,
+  "lease_mode": "baremetal",
   "main_memory": {
     "humanized_ram_size": "64 GiB",
-    "ram_size": 67445407744
+    "ram_size": 68719476736
   },
   "monitoring": {
     "wattmeter": false
   },
   "network_adapters": [
     {
-      "bridged": false,
       "device": "eno1",
       "driver": "bnx2x",
       "enabled": true,
       "interface": "Ethernet",
       "mac": "44:a8:42:98:54:e9",
-      "management": false,
-      "model": "NetXtreme II BCM57810 10 Gigabit Ethernet (rev 10)",
-      "mounted": true,
-      "rate": 10000000000,
-      "vendor": "Broadcom Corporation"
+      "model": "NetXtreme II BCM57810 10 Gigabit Ethernet",
+      "vendor": "Broadcom"
     },
     {
-      "bridged": false,
       "device": "eno2",
       "driver": "bnx2x",
-      "enabled": false,
+      "enabled": true,
       "interface": "Ethernet",
       "mac": "44:a8:42:98:54:ec",
-      "management": false,
-      "model": "NetXtreme II BCM57810 10 Gigabit Ethernet (rev 10)",
-      "mounted": false,
-      "rate": 10000000000,
-      "vendor": "Broadcom Corporation"
+      "model": "NetXtreme II BCM57810 10 Gigabit Ethernet",
+      "vendor": "Broadcom"
     }
   ],
   "node_name": "c06-46",
   "node_type": "storage",
   "placement": {
-    "rack": 6
+    "rack": "6"
   },
   "processor": {
-    "cache_l1": null,
-    "cache_l1d": 32768,
-    "cache_l1i": 32768,
-    "cache_l2": 262144,
-    "cache_l3": 26214400,
-    "clock_speed": 3000000000,
+    "clock_speed": 2300000000,
     "instruction_set": "x86_64",
-    "model": "Intel Xeon",
-    "other_description": "Intel(R) Xeon(R) CPU E5-2650 v3 @ 2.30GHz",
-    "vendor": "Intel",
-    "version": "E5-2650 v3"
+    "model": "Intel(R) Xeon(R) CPU E5-2650 v3 @ 2.30GHz",
+    "vendor": "Intel"
   },
   "storage_devices": [
     {
-      "device": "sda",
-      "driver": "megaraid_sas",
-      "humanized_size": "2 TB",
+      "device": "sdi",
+      "humanized_size": "2000 GB",
       "interface": "SAS",
+      "media_type": "Rotational",
       "model": "ST2000NX0273",
       "rev": "NS27",
-      "size": 2000398934016,
-      "vendor": "Seagate"
-    },
-    {
-      "device": "sdb",
-      "driver": "megaraid_sas",
-      "humanized_size": "2 TB",
-      "interface": "SAS",
-      "model": "ST2000NX0273",
-      "rev": "NS27",
-      "size": 2000398934016,
-      "vendor": "Seagate"
-    },
-    {
-      "device": "sdc",
-      "driver": "megaraid_sas",
-      "humanized_size": "2 TB",
-      "interface": "SAS",
-      "model": "ST2000NX0273",
-      "rev": "NS27",
-      "size": 2000398934016,
-      "vendor": "Seagate"
+      "serial": "5000c50088e97347",
+      "size": 2000000000000,
+      "vendor": "Seagate",
+      "wwn": "0x5000c50088e97347"
     },
     {
       "device": "sdd",
-      "driver": "megaraid_sas",
-      "humanized_size": "2 TB",
+      "humanized_size": "2000 GB",
       "interface": "SAS",
+      "media_type": "Rotational",
       "model": "ST2000NX0273",
       "rev": "NS27",
-      "size": 2000398934016,
-      "vendor": "Seagate"
+      "serial": "5000c50088e99f1b",
+      "size": 2000000000000,
+      "vendor": "Seagate",
+      "wwn": "0x5000c50088e99f1b"
     },
     {
-      "device": "sde",
-      "driver": "megaraid_sas",
-      "humanized_size": "2 TB",
+      "device": "sdc",
+      "humanized_size": "2000 GB",
       "interface": "SAS",
+      "media_type": "Rotational",
       "model": "ST2000NX0273",
       "rev": "NS27",
-      "size": 2000398934016,
-      "vendor": "Seagate"
-    },
-    {
-      "device": "sdf",
-      "driver": "megaraid_sas",
-      "humanized_size": "2 TB",
-      "interface": "SAS",
-      "model": "ST2000NX0273",
-      "rev": "NS27",
-      "size": 2000398934016,
-      "vendor": "Seagate"
+      "serial": "5000c50088e9a0bb",
+      "size": 2000000000000,
+      "vendor": "Seagate",
+      "wwn": "0x5000c50088e9a0bb"
     },
     {
       "device": "sdg",
-      "driver": "megaraid_sas",
-      "humanized_size": "2 TB",
+      "humanized_size": "2000 GB",
       "interface": "SAS",
+      "media_type": "Rotational",
       "model": "ST2000NX0273",
       "rev": "NS27",
-      "size": 2000398934016,
-      "vendor": "Seagate"
+      "serial": "5000c50088e9d813",
+      "size": 2000000000000,
+      "vendor": "Seagate",
+      "wwn": "0x5000c50088e9d813"
     },
     {
-      "device": "sdh",
-      "driver": "megaraid_sas",
-      "humanized_size": "2 TB",
+      "device": "sdf",
+      "humanized_size": "2000 GB",
       "interface": "SAS",
+      "media_type": "Rotational",
       "model": "ST2000NX0273",
       "rev": "NS27",
-      "size": 2000398934016,
-      "vendor": "Seagate"
-    },
-    {
-      "device": "sdi",
-      "driver": "megaraid_sas",
-      "humanized_size": "2 TB",
-      "interface": "SAS",
-      "model": "ST2000NX0273",
-      "rev": "NS27",
-      "size": 2000398934016,
-      "vendor": "Seagate"
-    },
-    {
-      "device": "sdj",
-      "driver": "megaraid_sas",
-      "humanized_size": "2 TB",
-      "interface": "SAS",
-      "model": "ST2000NX0273",
-      "rev": "NS27",
-      "size": 2000398934016,
-      "vendor": "Seagate"
-    },
-    {
-      "device": "sdk",
-      "driver": "megaraid_sas",
-      "humanized_size": "2 TB",
-      "interface": "SAS",
-      "model": "ST2000NX0273",
-      "rev": "NS27",
-      "size": 2000398934016,
-      "vendor": "Seagate"
+      "serial": "5000c50088ea32c7",
+      "size": 2000000000000,
+      "vendor": "Seagate",
+      "wwn": "0x5000c50088ea32c7"
     },
     {
       "device": "sdl",
-      "driver": "megaraid_sas",
-      "humanized_size": "2 TB",
+      "humanized_size": "2000 GB",
       "interface": "SAS",
+      "media_type": "Rotational",
       "model": "ST2000NX0273",
       "rev": "NS27",
-      "size": 2000398934016,
-      "vendor": "Seagate"
-    },
-    {
-      "device": "sdm",
-      "driver": "megaraid_sas",
-      "humanized_size": "2 TB",
-      "interface": "SAS",
-      "model": "ST2000NX0273",
-      "rev": "NS27",
-      "size": 2000398934016,
-      "vendor": "Seagate"
-    },
-    {
-      "device": "sdn",
-      "driver": "megaraid_sas",
-      "humanized_size": "2 TB",
-      "interface": "SAS",
-      "model": "ST2000NX0273",
-      "rev": "NS27",
-      "size": 2000398934016,
-      "vendor": "Seagate"
+      "serial": "5000c50088eabe0f",
+      "size": 2000000000000,
+      "vendor": "Seagate",
+      "wwn": "0x5000c50088eabe0f"
     },
     {
       "device": "sdo",
-      "driver": "megaraid_sas",
-      "humanized_size": "2 TB",
+      "humanized_size": "2000 GB",
       "interface": "SAS",
+      "media_type": "Rotational",
       "model": "ST2000NX0273",
       "rev": "NS27",
-      "size": 2000398934016,
-      "vendor": "Seagate"
+      "serial": "5000c50088eac7c7",
+      "size": 2000000000000,
+      "vendor": "Seagate",
+      "wwn": "0x5000c50088eac7c7"
+    },
+    {
+      "device": "sdh",
+      "humanized_size": "2000 GB",
+      "interface": "SAS",
+      "media_type": "Rotational",
+      "model": "ST2000NX0273",
+      "rev": "NS27",
+      "serial": "5000c50088eb8637",
+      "size": 2000000000000,
+      "vendor": "Seagate",
+      "wwn": "0x5000c50088eb8637"
+    },
+    {
+      "device": "sda",
+      "humanized_size": "2000 GB",
+      "interface": "SAS",
+      "media_type": "Rotational",
+      "model": "ST2000NX0273",
+      "rev": "NS27",
+      "serial": "5000c50088eb9043",
+      "size": 2000000000000,
+      "vendor": "Seagate",
+      "wwn": "0x5000c50088eb9043"
+    },
+    {
+      "device": "sdj",
+      "humanized_size": "2000 GB",
+      "interface": "SAS",
+      "media_type": "Rotational",
+      "model": "ST2000NX0273",
+      "rev": "NS27",
+      "serial": "5000c50088ebe8a3",
+      "size": 2000000000000,
+      "vendor": "Seagate",
+      "wwn": "0x5000c50088ebe8a3"
+    },
+    {
+      "device": "sdn",
+      "humanized_size": "2000 GB",
+      "interface": "SAS",
+      "media_type": "Rotational",
+      "model": "ST2000NX0273",
+      "rev": "NS27",
+      "serial": "5000c50088ebed37",
+      "size": 2000000000000,
+      "vendor": "Seagate",
+      "wwn": "0x5000c50088ebed37"
+    },
+    {
+      "device": "sdm",
+      "humanized_size": "2000 GB",
+      "interface": "SAS",
+      "media_type": "Rotational",
+      "model": "ST2000NX0273",
+      "rev": "NS27",
+      "serial": "5000c50088ebeddb",
+      "size": 2000000000000,
+      "vendor": "Seagate",
+      "wwn": "0x5000c50088ebeddb"
+    },
+    {
+      "device": "sdk",
+      "humanized_size": "2000 GB",
+      "interface": "SAS",
+      "media_type": "Rotational",
+      "model": "ST2000NX0273",
+      "rev": "NS27",
+      "serial": "5000c50088ebf91f",
+      "size": 2000000000000,
+      "vendor": "Seagate",
+      "wwn": "0x5000c50088ebf91f"
     },
     {
       "device": "sdp",
-      "driver": "megaraid_sas",
-      "humanized_size": "2 TB",
+      "humanized_size": "2000 GB",
       "interface": "SAS",
+      "media_type": "Rotational",
       "model": "ST2000NX0273",
       "rev": "NS27",
-      "size": 2000398934016,
-      "vendor": "Seagate"
+      "serial": "5000c50088ebf9a7",
+      "size": 2000000000000,
+      "vendor": "Seagate",
+      "wwn": "0x5000c50088ebf9a7"
+    },
+    {
+      "device": "sdb",
+      "humanized_size": "2000 GB",
+      "interface": "SAS",
+      "media_type": "Rotational",
+      "model": "ST2000NX0273",
+      "rev": "NS27",
+      "serial": "5000c50088ec92e7",
+      "size": 2000000000000,
+      "vendor": "Seagate",
+      "wwn": "0x5000c50088ec92e7"
+    },
+    {
+      "device": "sde",
+      "humanized_size": "2000 GB",
+      "interface": "SAS",
+      "media_type": "Rotational",
+      "model": "ST2000NX0273",
+      "rev": "NS27",
+      "serial": "5000c50088edd8cf",
+      "size": 2000000000000,
+      "vendor": "Seagate",
+      "wwn": "0x5000c50088edd8cf"
     },
     {
       "device": "sdq",
-      "driver": "ahci",
       "humanized_size": "400 GB",
       "interface": "SATA",
+      "media_type": "SSD",
       "model": "INTEL SSDSC1BG40",
-      "rev": "DL23",
-      "size": 400088457216,
-      "vendor": "Intel"
+      "rev": "G201DL29",
+      "serial": "BTHC601201PB400RGN",
+      "size": 400000000000,
+      "wwn": "0x55cd2e404c18a1d2"
     }
   ],
   "supported_job_types": {
